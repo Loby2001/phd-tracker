@@ -318,7 +318,7 @@
     "country": null,
     "city": null,
     "payText": null,
-    "locTried": false,
+    "locTried": true,
     "id": "id13kq1em_65",
     "matchedKeywords": [
       "sustainable chemistry"
@@ -413,7 +413,7 @@
     "country": null,
     "city": null,
     "payText": null,
-    "locTried": false,
+    "locTried": true,
     "id": "id1b9ar5t_71",
     "matchedKeywords": [
       "sustainable chemistry"
@@ -470,7 +470,7 @@
     "country": null,
     "city": null,
     "payText": null,
-    "locTried": false,
+    "locTried": true,
     "id": "id16l2njb_87",
     "matchedKeywords": [
       "sustainable chemistry"
